@@ -175,3 +175,7 @@ html, body {
     }
   }
   
+
+/* Link to the author's website */
+.author-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.author-link:hover { text-decoration-thickness: 2px; }
